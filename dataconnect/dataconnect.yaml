@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "mountainview"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "mountainview-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./connector"]
